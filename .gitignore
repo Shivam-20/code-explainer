@@ -4,3 +4,6 @@ __pycache__/
 .venv/
 *.mmd.tmp
 .DS_Store
+
+# ZCode session state (plan files, agent scratch) — not part of the skill
+.zcode/
